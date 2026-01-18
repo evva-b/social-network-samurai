@@ -1,19 +1,19 @@
 {
   "files": {
     "main.css": "/social-network-samurai/static/css/main.579f8393.css",
-    "main.js": "/social-network-samurai/static/js/main.2c2dcf01.js",
+    "main.js": "/social-network-samurai/static/js/main.f5b71077.js",
     "static/js/453.01921e5d.chunk.js": "/social-network-samurai/static/js/453.01921e5d.chunk.js",
     "static/css/492.a5beae2d.chunk.css": "/social-network-samurai/static/css/492.a5beae2d.chunk.css",
     "static/js/492.1e95d241.chunk.js": "/social-network-samurai/static/js/492.1e95d241.chunk.js",
     "index.html": "/social-network-samurai/index.html",
     "main.579f8393.css.map": "/social-network-samurai/static/css/main.579f8393.css.map",
-    "main.2c2dcf01.js.map": "/social-network-samurai/static/js/main.2c2dcf01.js.map",
+    "main.f5b71077.js.map": "/social-network-samurai/static/js/main.f5b71077.js.map",
     "453.01921e5d.chunk.js.map": "/social-network-samurai/static/js/453.01921e5d.chunk.js.map",
     "492.a5beae2d.chunk.css.map": "/social-network-samurai/static/css/492.a5beae2d.chunk.css.map",
     "492.1e95d241.chunk.js.map": "/social-network-samurai/static/js/492.1e95d241.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.579f8393.css",
-    "static/js/main.2c2dcf01.js"
+    "static/js/main.f5b71077.js"
   ]
 }
